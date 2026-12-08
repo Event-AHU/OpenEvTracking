@@ -68,6 +68,17 @@ Robust visual object tracking (VOT) remains challenging in high-speed motion sce
 If you find these works useful for your research, please cite the following papers. 
 
 ```
+@misc{wang2026APRTrack,
+      title={Active Adversarial Perturbation-driven Associative Memory Retrieval for RGB-Event Visual Object Tracking}, 
+      author={Xiao Wang and Xufeng Lou and Zikang Yan and Shiao Wang and Lan Chen and Si-Bao Chen and Zhicheng Zhao},
+      year={2026},
+      eprint={2606.26455},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2606.26455}, 
+}
+
+
 @misc{wang2026PSMTrack,
       title={Dynamic Pondering Sparsity-aware Mixture-of-Experts Transformer for Event Stream based Visual Object Tracking}, 
       author={Shiao Wang and Xiao Wang and Duoqing Yang and Wenhao Zhang and Bo Jiang and Lin Zhu and Yonghong Tian and Bin Luo},
@@ -77,6 +88,7 @@ If you find these works useful for your research, please cite the following pape
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2605.06112}, 
 }
+
 
 @misc{wang2026APMTrack,
       title={Decoupling Amplitude and Phase Attention in Frequency Domain for RGB-Event based Visual Object Tracking}, 
