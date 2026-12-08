@@ -64,13 +64,19 @@ python tracking/test.py --tracker_name aprtrack --tracker_param coesot --dataset
 [[OSTrack](https://github.com/botaoye/OSTrack)] 
 [[SUTrack](https://github.com/chenxin-dlut/SUTrack)] 
 
+
+
 # :newspaper: Citation 
+If you find this work useful for your research, please cite the following papers: 
 ```bibtex
-@article{wang2026active,
-  title={Active Adversarial Perturbation-driven Associative Memory Retrieval for RGB-Event Visual Object Tracking},
-  author={Wang, Xiao and Lou, Xufeng and Yan, Zikang and Chen, Lan and Chen, Sibao and Wang, Yaowei and Tian, Yonghong and Tang, Jin},
-  journal={arXiv preprint arXiv:2606.26455},
-  year={2026}
+@misc{wang2026APRTrack,
+      title={Active Adversarial Perturbation-driven Associative Memory Retrieval for RGB-Event Visual Object Tracking}, 
+      author={Xiao Wang and Xufeng Lou and Zikang Yan and Shiao Wang and Lan Chen and Si-Bao Chen and Zhicheng Zhao},
+      year={2026},
+      eprint={2606.26455},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2606.26455}, 
 }
 ```
 
